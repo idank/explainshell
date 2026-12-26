@@ -12,7 +12,7 @@ if __name__ == "__main__":
         force=True,
     )
 
-    app = create_app()
+    app = create_app(db_path=config.DB_PATH or "explainshell.db")
     port = int(os.environ.get("PORT", 5000))
 
     if config.HOST_IP:
